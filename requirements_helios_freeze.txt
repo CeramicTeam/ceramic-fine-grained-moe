@@ -64,7 +64,7 @@ oauthlib==3.2.2
 opt_einsum==3.4.0
 packaging==24.1
 pandas==2.2.3
-paramiko==3.5.0
+paramiko==5.0.0
 pathspec==0.12.1
 patsy==0.5.6
 performer-pytorch==1.1.4
