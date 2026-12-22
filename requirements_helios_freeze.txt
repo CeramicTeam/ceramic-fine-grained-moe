@@ -107,7 +107,7 @@ tenacity==9.0.0
 tokenizers==0.20.1
 torch==2.5.0+cu124.post2
 tqdm==4.66.5
-transformers==4.46.0
+transformers==5.25.0
 triton==3.0.0
 types-python-dateutil==2.9.0.20241003
 typing_extensions==4.12.2
