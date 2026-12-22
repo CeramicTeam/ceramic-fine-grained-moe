@@ -6,7 +6,7 @@ attrs==24.2.0
 autoflake==2.3.1
 axial_positional_embedding==0.2.1
 bcrypt==4.2.0
-black==24.10.0
+black==26.10.1
 boto3==1.35.49
 botocore==1.35.49
 bravado==11.0.3
