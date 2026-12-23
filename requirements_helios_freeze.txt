@@ -75,7 +75,7 @@ plotly-express==0.4.1
 propcache==0.2.0
 protobuf==5.28.3
 psutil==6.1.0
-pyarrow==17.0.0
+pyarrow==23.0.1
 pycparser==2.22
 pyflakes==3.2.0
 PyJWT==2.9.0
