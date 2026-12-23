@@ -40,7 +40,7 @@ idna==3.10
 importlib_resources==6.4.5
 invoke==2.2.0
 isoduration==20.11.0
-Jinja2==3.1.4
+Jinja2==3.1.6
 jmespath==1.0.1
 jsonpointer==3.0.0
 jsonref==1.1.0
