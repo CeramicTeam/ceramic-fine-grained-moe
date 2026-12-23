@@ -28,7 +28,7 @@ einops==0.8.0
 fabric==3.2.2
 fancy-einsum==0.0.3
 filelock==3.16.1
-fonttools==4.54.1
+fonttools==4.60.2
 fqdn==1.5.1
 frozenlist==1.5.0
 fsspec==2024.9.0
